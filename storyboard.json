@@ -1,0 +1,150 @@
+{
+  "title": "PLACEHOLDER: The Road to the Market (replace with your own story)",
+  "language": "en",
+  "audience": {
+    "who": "PLACEHOLDER: my cousins abroad who never saw the town where our grandmother grew up",
+    "where": "PLACEHOLDER: on their phones, in a family group chat, vertical",
+    "feeling": "PLACEHOLDER: close to her, and a little proud"
+  },
+  "style_block": "hand-painted gouache illustration, warm earth palette, soft morning light, visible paper grain, gentle film grain",
+  "character": {
+    "name": "Grandmother (illustrated, not a likeness of a real person)",
+    "description": "an elderly woman in a white cotton shawl with a woven border, a straw basket on her arm, calm weathered face"
+  },
+  "consent": {
+    "real_person_appears": false,
+    "record": "ETHICS.md#consent"
+  },
+  "music": {
+    "caption": "slow warm acoustic texture, soft strings and a gentle lyre-like pluck, unhurried, no lead melody, instrumental",
+    "bpm": 72,
+    "key": "D minor",
+    "duration_s": 60,
+    "instrumental": true,
+    "chosen_candidate": "",
+    "chosen_because": ""
+  },
+  "end_card": "Made with AI. Story and narration by the filmmaker.",
+  "shots": [
+    {
+      "id": "s01",
+      "reason": "Establish the place and the hour before anyone appears.",
+      "shot_size": "extreme-wide",
+      "min_duration_s": 8,
+      "image_prompt": "a hillside town at dawn, tin roofs and eucalyptus, mist in the valley",
+      "motion_prompt": "slow drift of mist, camera pushes in gently",
+      "camera": "push-in",
+      "narration": {
+        "text": "Every morning, before the town woke, my grandmother was already on the road.",
+        "text_en": "Every morning, before the town woke, my grandmother was already on the road.",
+        "style": "calm, warm, unhurried"
+      },
+      "seed": 1101
+    },
+    {
+      "id": "s02",
+      "reason": "Introduce her as a person, not a symbol.",
+      "shot_size": "medium",
+      "min_duration_s": 8,
+      "image_prompt": "{character} stepping out of a doorway into blue morning light",
+      "motion_prompt": "she walks forward slowly, camera static",
+      "camera": "static",
+      "narration": {
+        "text": "She carried a basket, and a patience I have never learned.",
+        "text_en": "She carried a basket, and a patience I have never learned.",
+        "style": "calm, warm, unhurried"
+      },
+      "seed": 1102
+    },
+    {
+      "id": "s03",
+      "reason": "Show the journey is long, which is the point of the story.",
+      "shot_size": "wide",
+      "min_duration_s": 8,
+      "image_prompt": "{character} walking a long dirt road between fields, small in the frame",
+      "motion_prompt": "slow pan following her, light breeze in the grass",
+      "camera": "pan-right",
+      "narration": {
+        "text": "It was a three hour walk to the market, and she never once called it far.",
+        "text_en": "It was a three hour walk to the market, and she never once called it far.",
+        "style": "calm, warm, unhurried"
+      },
+      "seed": 1103
+    },
+    {
+      "id": "s04",
+      "reason": "A close detail carries the emotion that the wide shots cannot.",
+      "shot_size": "insert",
+      "min_duration_s": 8,
+      "image_prompt": "close view of weathered hands holding a woven straw basket handle",
+      "motion_prompt": "tiny sway of the basket, camera pushes in slightly",
+      "camera": "push-in",
+      "narration": {
+        "text": "Inside, only what she grew: onions, chilli, and a little wild honey.",
+        "text_en": "Inside, only what she grew: onions, chilli, and a little wild honey.",
+        "style": "calm, warm, unhurried"
+      },
+      "seed": 1104
+    },
+    {
+      "id": "s05",
+      "reason": "Arrival: the world gets louder, the story's turn.",
+      "shot_size": "wide",
+      "min_duration_s": 8,
+      "image_prompt": "a busy open-air market at mid-morning, colourful awnings, sacks of spice",
+      "motion_prompt": "slow pull back revealing the crowd",
+      "camera": "pull-out",
+      "narration": {
+        "text": "At the market she would sit on the same stone, every day, for forty years.",
+        "text_en": "At the market she would sit on the same stone, every day, for forty years.",
+        "style": "calm, warm, unhurried"
+      },
+      "seed": 1105
+    },
+    {
+      "id": "s06",
+      "reason": "The emotional centre: what she gave, said through a face.",
+      "shot_size": "close",
+      "min_duration_s": 8,
+      "image_prompt": "{character} smiling quietly while counting coins, close portrait",
+      "motion_prompt": "she looks up slowly, camera pushes in gently",
+      "camera": "push-in",
+      "narration": {
+        "text": "She sold everything she brought, and she paid for every school book I ever owned.",
+        "text_en": "She sold everything she brought, and she paid for every school book I ever owned.",
+        "style": "soft, a little slower"
+      },
+      "seed": 1106
+    },
+    {
+      "id": "s07",
+      "reason": "Return journey in warm light, closing the loop of the first shots.",
+      "shot_size": "wide",
+      "min_duration_s": 8,
+      "image_prompt": "{character} walking home on the dirt road at golden hour, long shadow",
+      "motion_prompt": "slow pan with her, warm light flickers through trees",
+      "camera": "pan-left",
+      "narration": {
+        "text": "Then she walked home, the same road, the same patience.",
+        "text_en": "Then she walked home, the same road, the same patience.",
+        "style": "calm, warm, unhurried"
+      },
+      "seed": 1107
+    },
+    {
+      "id": "s08",
+      "reason": "Land the feeling for the audience: what she left us.",
+      "shot_size": "extreme-wide",
+      "min_duration_s": 8,
+      "image_prompt": "the hillside town at dusk, lamps lit, the road empty and glowing",
+      "motion_prompt": "slow pull back, lamps glow, still air",
+      "camera": "pull-out",
+      "narration": {
+        "text": "When I am tired, I think of that road. And I keep walking.",
+        "text_en": "When I am tired, I think of that road. And I keep walking.",
+        "style": "soft, slow, final"
+      },
+      "seed": 1108
+    }
+  ]
+}
